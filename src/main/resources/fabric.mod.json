@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "bedrock-hud-share",
+  "version": "1.2.0",
+  "name": "Bedrock HUD Share",
+  "description": "Lets Yousef's Bedrock HUD mods and Geyser's cooldown bar share one message, so they can't blank each other. Comes inside those mods.",
+  "authors": [
+    "Yousef"
+  ],
+  "license": "GPL-3.0-only",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "yousef.hudshare.HudShare"
+    ]
+  },
+  "mixins": [
+    "bedrock-hud-share.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "fabric-api": "*",
+    "geyser-fabric": "*"
+  }
+}
